@@ -1,0 +1,73 @@
+﻿<XtraSerializer version="1.0" application="View">
+  <property name="#LayoutVersion" />
+  <property name="OptionsView" isnull="true" iskey="true">
+    <property name="ColumnAutoWidth">false</property>
+    <property name="ShowAutoFilterRow">true</property>
+    <property name="ShowFooter">true</property>
+  </property>
+  <property name="ActiveFilterEnabled">true</property>
+  <property name="Columns" iskey="true" value="10">
+    <property name="Item1" isnull="true" iskey="true">
+      <property name="Name">colGroupId</property>
+    </property>
+    <property name="Item2" isnull="true" iskey="true">
+      <property name="Name">colGroupType</property>
+      <property name="VisibleIndex">1</property>
+      <property name="Visible">true</property>
+      <property name="Width">156</property>
+    </property>
+    <property name="Item3" isnull="true" iskey="true">
+      <property name="Name">colGroupName</property>
+      <property name="VisibleIndex">2</property>
+      <property name="Visible">true</property>
+      <property name="Width">147</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">GroupName</property>
+          <property name="SummaryType">Count</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item4" isnull="true" iskey="true">
+      <property name="Name">colRemark1</property>
+      <property name="VisibleIndex">3</property>
+      <property name="Visible">true</property>
+      <property name="Width">74</property>
+    </property>
+    <property name="Item5" isnull="true" iskey="true">
+      <property name="Name">colRemark2</property>
+      <property name="VisibleIndex">4</property>
+      <property name="Visible">true</property>
+      <property name="Width">74</property>
+    </property>
+    <property name="Item6" isnull="true" iskey="true">
+      <property name="Name">colDispSrNo</property>
+      <property name="VisibleIndex">0</property>
+      <property name="Visible">true</property>
+      <property name="Width">69</property>
+    </property>
+    <property name="Item7" isnull="true" iskey="true">
+      <property name="Name">colBranchId</property>
+    </property>
+    <property name="Item8" isnull="true" iskey="true">
+      <property name="Name">colCId</property>
+    </property>
+    <property name="Item9" isnull="true" iskey="true">
+      <property name="Name">colIsActive</property>
+    </property>
+    <property name="Item10" isnull="true" iskey="true">
+      <property name="Name">colURights</property>
+      <property name="VisibleIndex">5</property>
+      <property name="Visible">true</property>
+      <property name="Width">67</property>
+    </property>
+  </property>
+  <property name="ActiveFilterString" />
+  <property name="MRUFilters">~Xtra#Base64AAEAAAD/////AQAAAAAAAAAMAgAAAF1EZXZFeHByZXNzLlh0cmFHcmlkLnYxNy4xLCBWZXJzaW9uPTE3LjEuMy4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI4OGQxNzU0ZDcwMGU0OWEFAQAAADZEZXZFeHByZXNzLlh0cmFHcmlkLlZpZXdzLkJhc2UuTVJVVmlld0ZpbHRlckNvbGxlY3Rpb24BAAAAE0NvbGxlY3Rpb25CYXNlK2xpc3QDHFN5c3RlbS5Db2xsZWN0aW9ucy5BcnJheUxpc3QCAAAACQMAAAAEAwAAABxTeXN0ZW0uQ29sbGVjdGlvbnMuQXJyYXlMaXN0AwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24FAAAICAkEAAAABgAAACoAAAAQBAAAAAgAAAAJBQAAAAkGAAAACQcAAAAJCAAAAAkJAAAACQoAAAANAgwLAAAAWURldkV4cHJlc3MuRGF0YS52MTcuMSwgVmVyc2lvbj0xNy4xLjMuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1iODhkMTc1NGQ3MDBlNDlhBQUAAAApRGV2RXhwcmVzcy5YdHJhR3JpZC5WaWV3cy5CYXNlLlZpZXdGaWx0ZXICAAAAGGZOb25Db2x1bW5GaWx0ZXJDcml0ZXJpYRNDb2xsZWN0aW9uQmFzZStsaXN0BAMqRGV2RXhwcmVzcy5EYXRhLkZpbHRlcmluZy5Dcml0ZXJpYU9wZXJhdG9yCwAAABxTeXN0ZW0uQ29sbGVjdGlvbnMuQXJyYXlMaXN0AgAAAAoJDAAAAAEGAAAABQAAAAoJDQAAAAEHAAAABQAAAAoJDgAAAAEIAAAABQAAAAoJDwAAAAEJAAAABQAAAAoJEAAAAAEKAAAABQAAAAoJEQAAAAEMAAAAAwAAAAkSAAAAAQAAAAMAAAABDQAAAAMAAAAJEwAAAAEAAAADAAAAAQ4AAAADAAAACRQAAAABAAAAAwAAAAEPAAAAAwAAAAkVAAAAAQAAAAMAAAABEAAAAAMAAAAJFgAAAAEAAAADAAAAAREAAAADAAAACRcAAAABAAAAAwAAABASAAAABAAAAAkYAAAADQMQEwAAAAQAAAAJGQAAAA0DEBQAAAAEAAAACRoAAAANAxAVAAAABAAAAAkbAAAADQMQFgAAAAQAAAAJHAAAAA0DEBcAAAAEAAAACR0AAAANAwweAAAAGURldkV4cHJlc3MuWHRyYUdyaWQudjE3LjEFGAAAADNEZXZFeHByZXNzLlh0cmFHcmlkLlZpZXdzLkJhc2UuVmlld0NvbHVtbkZpbHRlckluZm8CAAAABkZpbHRlcgZDb2x1bW4EASxEZXZFeHByZXNzLlh0cmFHcmlkLkNvbHVtbnMuQ29sdW1uRmlsdGVySW5mbx4AAAAeAAAACR8AAAAGIAAAAAxjb2xHcm91cE5hbWUBGQAAABgAAAAJIQAAAAkgAAAAARoAAAAYAAAACSMAAAAJIAAAAAEbAAAAGAAAAAklAAAACSAAAAABHAAAABgAAAAJJwAAAAkgAAAAAR0AAAAYAAAACSkAAAAJIAAAAAUfAAAALERldkV4cHJlc3MuWHRyYUdyaWQuQ29sdW1ucy5Db2x1bW5GaWx0ZXJJbmZvBQAAAARUeXBlBEtpbmQLRGlzcGxheVRleHQMRmlsdGVyU3RyaW5nBVZhbHVlAAABAQIICB4AAAABAAAAAAAAAAYrAAAAAAYsAAAAFVtHcm91cE5hbWVdIExpa2UgJyUlJwoBIQAAAB8AAAABAAAAAAAAAAkrAAAABi4AAAAWW0dyb3VwTmFtZV0gTGlrZSAnJWolJwoBIwAAAB8AAAABAAAAAAAAAAkrAAAABjAAAAAXW0dyb3VwTmFtZV0gTGlrZSAnJWp1JScKASUAAAAfAAAAAQAAAAAAAAAJKwAAAAYyAAAAGFtHcm91cE5hbWVdIExpa2UgJyVqdW4lJwoBJwAAAB8AAAABAAAAAAAAAAkrAAAABjQAAAAXW0dyb3VwTmFtZV0gTGlrZSAnJXVuJScKASkAAAAfAAAAAQAAAAAAAAAJKwAAAAY2AAAAFltHcm91cE5hbWVdIExpa2UgJyV1JScKCw==</property>
+  <property name="SortInfo">~Xtra#Base64AAEAAAD/////AQAAAAAAAAAMAgAAAF1EZXZFeHByZXNzLlh0cmFHcmlkLnYxNy4xLCBWZXJzaW9uPTE3LjEuMy4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI4OGQxNzU0ZDcwMGU0OWEFAQAAADhEZXZFeHByZXNzLlh0cmFHcmlkLkNvbHVtbnMuR3JpZENvbHVtblNvcnRJbmZvQ29sbGVjdGlvbgQAAAAKZ3JvdXBDb3VudAVjbG9uZQ9jbG9uZUdyb3VwQ291bnQTQ29sbGVjdGlvbkJhc2UrbGlzdAADAAMIsgFTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5MaXN0YDFbW0RldkV4cHJlc3MuWHRyYUdyaWQuQ29sdW1ucy5HcmlkQ29sdW1uU29ydEluZm8sIERldkV4cHJlc3MuWHRyYUdyaWQudjE3LjEsIFZlcnNpb249MTcuMS4zLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YV1dCBxTeXN0ZW0uQ29sbGVjdGlvbnMuQXJyYXlMaXN0AgAAAAAAAAAJAwAAAAEAAAAJBAAAAAQDAAAAsgFTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5MaXN0YDFbW0RldkV4cHJlc3MuWHRyYUdyaWQuQ29sdW1ucy5HcmlkQ29sdW1uU29ydEluZm8sIERldkV4cHJlc3MuWHRyYUdyaWQudjE3LjEsIFZlcnNpb249MTcuMS4zLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YV1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24EAAAwRGV2RXhwcmVzcy5YdHJhR3JpZC5Db2x1bW5zLkdyaWRDb2x1bW5Tb3J0SW5mb1tdAgAAAAgICQUAAAABAAAAAQAAAAQEAAAAHFN5c3RlbS5Db2xsZWN0aW9ucy5BcnJheUxpc3QDAAAABl9pdGVtcwVfc2l6ZQhfdmVyc2lvbgUAAAgICQYAAAABAAAAXgAAAAcFAAAAAAEAAAAEAAAABC5EZXZFeHByZXNzLlh0cmFHcmlkLkNvbHVtbnMuR3JpZENvbHVtblNvcnRJbmZvAgAAAAkHAAAADQMQBgAAAAQAAAAJCAAAAA0DDAkAAAAZRGV2RXhwcmVzcy5YdHJhR3JpZC52MTcuMQUHAAAALkRldkV4cHJlc3MuWHRyYUdyaWQuQ29sdW1ucy5HcmlkQ29sdW1uU29ydEluZm8CAAAACVNvcnRPcmRlcgpDb2x1bW5OYW1lAAEICQAAAAEAAAAGCgAAAAxjb2xHcm91cFR5cGUBCAAAAAcAAAABAAAACQoAAAAL</property>
+  <property name="GroupSummarySortInfoState" />
+  <property name="FindFilterText" />
+  <property name="FindPanelVisible">false</property>
+</XtraSerializer>

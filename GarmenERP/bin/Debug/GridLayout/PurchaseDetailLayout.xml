@@ -1,0 +1,466 @@
+﻿<XtraSerializer version="1.0" application="View">
+  <property name="#LayoutVersion" />
+  <property name="OptionsView" isnull="true" iskey="true">
+    <property name="ColumnAutoWidth">false</property>
+    <property name="ShowFooter">true</property>
+    <property name="ShowGroupPanel">false</property>
+  </property>
+  <property name="ActiveFilterEnabled">true</property>
+  <property name="Columns" iskey="true" value="30">
+    <property name="Item1" isnull="true" iskey="true">
+      <property name="Name">PurchaseDetailId</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">PurchaseDetailId</property>
+      <property name="FieldName">PurchaseDetailId</property>
+      <property name="ColumnEditName" />
+      <property name="Width">196</property>
+    </property>
+    <property name="Item2" isnull="true" iskey="true">
+      <property name="Name">PurchaseId</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">PurchaseId</property>
+      <property name="FieldName">PurchaseId</property>
+      <property name="ColumnEditName" />
+      <property name="Width">162</property>
+    </property>
+    <property name="Item3" isnull="true" iskey="true">
+      <property name="Name">SrNo</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="FieldName">SrNo</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">0</property>
+      <property name="Visible">true</property>
+      <property name="Width">73</property>
+    </property>
+    <property name="Item4" isnull="true" iskey="true">
+      <property name="Name">ItemId</property>
+      <property name="Caption">Item Name</property>
+      <property name="FieldName">ItemId</property>
+      <property name="ColumnEditName">repItemId</property>
+      <property name="VisibleIndex">4</property>
+      <property name="Visible">true</property>
+      <property name="Width">128</property>
+    </property>
+    <property name="Item5" isnull="true" iskey="true">
+      <property name="Name">PCS</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">PCS</property>
+      <property name="FieldName">PCS</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">5</property>
+      <property name="Visible">true</property>
+      <property name="Width">57</property>
+    </property>
+    <property name="Item6" isnull="true" iskey="true">
+      <property name="Name">Qty</property>
+      <property name="Caption">Qty</property>
+      <property name="FieldName">Qty</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">6</property>
+      <property name="Visible">true</property>
+      <property name="Width">54</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">Qty</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item7" isnull="true" iskey="true">
+      <property name="Name">ItemRate</property>
+      <property name="Caption">Rate</property>
+      <property name="FieldName">ItemRate</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">7</property>
+      <property name="Visible">true</property>
+      <property name="Width">79</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">ItemRate</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item8" isnull="true" iskey="true">
+      <property name="Name">BarCode</property>
+      <property name="Caption">BarCode</property>
+      <property name="FieldName">BarCode</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">1</property>
+      <property name="Visible">true</property>
+      <property name="Width">110</property>
+    </property>
+    <property name="Item9" isnull="true" iskey="true">
+      <property name="Name">Remark</property>
+      <property name="Caption">Remark</property>
+      <property name="FieldName">Remark</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">19</property>
+      <property name="Visible">true</property>
+      <property name="Width">137</property>
+    </property>
+    <property name="Item10" isnull="true" iskey="true">
+      <property name="Name">ItemCode</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">Item Code</property>
+      <property name="FieldName">ItemCode</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">2</property>
+      <property name="Visible">true</property>
+      <property name="Width">81</property>
+    </property>
+    <property name="Item11" isnull="true" iskey="true">
+      <property name="Name">ItemName</property>
+      <property name="Caption">ItemName</property>
+      <property name="FieldName">ItemName</property>
+      <property name="ColumnEditName" />
+      <property name="Width">118</property>
+    </property>
+    <property name="Item12" isnull="true" iskey="true">
+      <property name="Name">UOM</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">UOM</property>
+      <property name="FieldName">UOM</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">3</property>
+      <property name="Visible">true</property>
+      <property name="Width">64</property>
+    </property>
+    <property name="Item13" isnull="true" iskey="true">
+      <property name="Name">ItemTot</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">Item Tot</property>
+      <property name="FieldName">ItemTot</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">8</property>
+      <property name="Visible">true</property>
+      <property name="Width">97</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">ItemTot</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item14" isnull="true" iskey="true">
+      <property name="Name">Disc_Per</property>
+      <property name="Caption">Disc Per.</property>
+      <property name="FieldName">Disc_Per</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">9</property>
+      <property name="Visible">true</property>
+      <property name="Width">89</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">Disc_Per</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item15" isnull="true" iskey="true">
+      <property name="Name">Disc_Amt</property>
+      <property name="Caption">Disc Amt</property>
+      <property name="FieldName">Disc_Amt</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">10</property>
+      <property name="Visible">true</property>
+      <property name="Width">80</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">Disc_Amt</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item16" isnull="true" iskey="true">
+      <property name="Name">TaxableAmt</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">Taxable_Amt</property>
+      <property name="FieldName">Taxable_Amt</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">11</property>
+      <property name="Visible">true</property>
+      <property name="Width">110</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">Taxable_Amt</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item17" isnull="true" iskey="true">
+      <property name="Name">TaxType</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">TaxType</property>
+      <property name="FieldName">TaxType</property>
+      <property name="ColumnEditName" />
+      <property name="Width">53</property>
+    </property>
+    <property name="Item18" isnull="true" iskey="true">
+      <property name="Name">TaxPer</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">TaxPer</property>
+      <property name="FieldName">TaxPer</property>
+      <property name="ColumnEditName" />
+      <property name="Width">44</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">TaxPer</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item19" isnull="true" iskey="true">
+      <property name="Name">CGST_Per</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">CGST Per</property>
+      <property name="FieldName">CGST_Per</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">12</property>
+      <property name="Visible">true</property>
+      <property name="Width">77</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">CGST_Per</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item20" isnull="true" iskey="true">
+      <property name="Name">CGST_Amt</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">CGST_Amt</property>
+      <property name="FieldName">CGST_Amt</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">13</property>
+      <property name="Visible">true</property>
+      <property name="Width">72</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">CGST_Amt</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item21" isnull="true" iskey="true">
+      <property name="Name">SGST_Per</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">SGST Per</property>
+      <property name="FieldName">SGST_Per</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">14</property>
+      <property name="Visible">true</property>
+      <property name="Width">63</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">SGST_Per</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item22" isnull="true" iskey="true">
+      <property name="Name">SGST_Amt</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">SGST_Amt</property>
+      <property name="FieldName">SGST_Amt</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">15</property>
+      <property name="Visible">true</property>
+      <property name="Width">87</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">SGST_Amt</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item23" isnull="true" iskey="true">
+      <property name="Name">IGST_Per</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">IGST_Per</property>
+      <property name="FieldName">IGST_Per</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">16</property>
+      <property name="Visible">true</property>
+      <property name="Width">73</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">IGST_Per</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item24" isnull="true" iskey="true">
+      <property name="Name">IGST_Amt</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">IGST_Amt</property>
+      <property name="FieldName">IGST_Amt</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">17</property>
+      <property name="Visible">true</property>
+      <property name="Width">81</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">IGST_Amt</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item25" isnull="true" iskey="true">
+      <property name="Name">FinalTotal</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">Final Total</property>
+      <property name="FieldName">FinalTotal</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">18</property>
+      <property name="Visible">true</property>
+      <property name="Width">68</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">FinalTotal</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item26" isnull="true" iskey="true">
+      <property name="Name">Remark1</property>
+      <property name="Caption">Remark1</property>
+      <property name="FieldName">Remark1</property>
+      <property name="ColumnEditName" />
+      <property name="Width">112</property>
+    </property>
+    <property name="Item27" isnull="true" iskey="true">
+      <property name="Name">Remark2</property>
+      <property name="Caption">Remark2</property>
+      <property name="FieldName">Remark2</property>
+      <property name="ColumnEditName" />
+      <property name="Width">20</property>
+    </property>
+    <property name="Item28" isnull="true" iskey="true">
+      <property name="Name">Remark3</property>
+      <property name="Caption">Remark3</property>
+      <property name="FieldName">Remark3</property>
+      <property name="ColumnEditName" />
+      <property name="Width">20</property>
+    </property>
+    <property name="Item29" isnull="true" iskey="true">
+      <property name="Name">Remark4</property>
+      <property name="Caption">Remark4</property>
+      <property name="FieldName">Remark4</property>
+      <property name="ColumnEditName" />
+      <property name="Width">125</property>
+    </property>
+    <property name="Item30" isnull="true" iskey="true">
+      <property name="Name">RefLedgerId</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+        <property name="AllowFocus">false</property>
+        <property name="ReadOnly">true</property>
+      </property>
+      <property name="Caption">RefLedgerId</property>
+      <property name="FieldName">RefLedgerId</property>
+      <property name="ColumnEditName" />
+      <property name="Width">105</property>
+    </property>
+  </property>
+  <property name="ActiveFilterString" />
+  <property name="GroupSummarySortInfoState" />
+  <property name="FindFilterText" />
+  <property name="FindPanelVisible">false</property>
+</XtraSerializer>

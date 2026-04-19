@@ -1,0 +1,9 @@
+*Download PlayWright Command*
+*Path:-C:\Users\abc\AppData\Local\ms-playwright\chromium-1155\chrome-win
+dotnet run
+playwright install -p "C:\path\to\your\project"
+dotnet tool install --global Microsoft.Playwright.CLI
+playwright install
+===================
+*Get HDD No*
+wmic diskdrive get model,serialNumber,size,mediaType > D:\HDD.txt

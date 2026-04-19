@@ -1,0 +1,1368 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="0" />
+    <Databases isList="true" count="1">
+      <Connection Ref="2" type="Stimulsoft.Report.Dictionary.StiSqlDatabase" isKey="true">
+        <Alias>Connection</Alias>
+        <ConnectionString>Integrated Security=False;Data Source=DESKTOP-SMIT\SUNRISE;Initial Catalog=db_Ams;Password=Ss.d@2017;User ID=sa</ConnectionString>
+        <Name>Connection</Name>
+      </Connection>
+    </Databases>
+    <DataSources isList="true" count="1">
+      <View_StudentPrint Ref="3" type="Stimulsoft.Report.Dictionary.StiSqlSource" isKey="true">
+        <Alias>View_StudentPrint</Alias>
+        <Columns isList="true" count="52">
+          <value>SCode,System.String</value>
+          <value>RDate,System.DateTime</value>
+          <value>StudentName,System.String</value>
+          <value>FatherName,System.String</value>
+          <value>MotherName,System.String</value>
+          <value>Add1,System.String</value>
+          <value>Add2,System.String</value>
+          <value>City,System.String</value>
+          <value>State,System.String</value>
+          <value>Pincode,System.String</value>
+          <value>Status,System.Int64</value>
+          <value>Mobno,System.String</value>
+          <value>Phono,System.String</value>
+          <value>BoardName,System.String</value>
+          <value>Course,System.String</value>
+          <value>Email,System.String</value>
+          <value>Reglion,System.String</value>
+          <value>Nationality,System.String</value>
+          <value>Category,System.String</value>
+          <value>Adhar,System.String</value>
+          <value>Dob,System.DateTime</value>
+          <value>Gender,System.String</value>
+          <value>Blood,System.String</value>
+          <value>Image,System.String</value>
+          <value>SSchoolName,System.String</value>
+          <value>SSCYear,System.DateTime</value>
+          <value>SSeatNo,System.String</value>
+          <value>STotalMark,System.String</value>
+          <value>SObtMark,System.String</value>
+          <value>SSCPer,System.Double</value>
+          <value>HSchoolName,System.String</value>
+          <value>HSCYear,System.DateTime</value>
+          <value>HSeatNo,System.String</value>
+          <value>HTotalMark,System.String</value>
+          <value>HObtMark,System.String</value>
+          <value>HSCPer,System.Double</value>
+          <value>Remark,System.String</value>
+          <value>BCode,System.String</value>
+          <value>BranchName,System.String</value>
+          <value>B_Add1,System.String</value>
+          <value>B_Add2,System.String</value>
+          <value>B_City,System.String</value>
+          <value>B_State,System.String</value>
+          <value>B_Pincode,System.String</value>
+          <value>B_PhNo,System.String</value>
+          <value>CName,System.String</value>
+          <value>C_Add1,System.String</value>
+          <value>C_Add2,System.String</value>
+          <value>C_City,System.String</value>
+          <value>C_State,System.String</value>
+          <value>C_Pincode,System.String</value>
+          <value>C_PhNo,System.String</value>
+        </Columns>
+        <CommandTimeout>30</CommandTimeout>
+        <Dictionary isRef="1" />
+        <Name>View_StudentPrint</Name>
+        <NameInSource>Connection</NameInSource>
+        <Parameters isList="true" count="0" />
+        <SqlCommand>select * from View_StudentPrint Where {Filter}</SqlCommand>
+      </View_StudentPrint>
+    </DataSources>
+    <Relations isList="true" count="0" />
+    <Report isRef="0" />
+    <Variables isList="true" count="1">
+      <value>,Filter,Filter,System.String,,False,False</value>
+    </Variables>
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page1 Ref="4" type="Page" isKey="true">
+      <Border>All;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Components isList="true" count="4">
+        <PageFooterBand1 Ref="5" type="PageFooterBand" isKey="true">
+          <Border>Top;Black;1;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,23.3,19,4.4</ClientRectangle>
+          <Components isList="true" count="5">
+            <Text37 Ref="6" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,0.1,4.25,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>b87d28d6de54482cbf6890a9421a1c13</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text37</Name>
+              <Page isRef="4" />
+              <Parent isRef="5" />
+              <Text>Terms And Conditions :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text37>
+            <Text41 Ref="7" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,0.7,12.45,1.91</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,9</Font>
+              <Guid>7a3ffae1434746459c38704de12615c1</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text41</Name>
+              <Page isRef="4" />
+              <Parent isRef="5" />
+              <Text>1.This Form Are Imported For student When Student Are selected in Merrit Round That 
+Time This For Require a Submit To Admin Office 
+2.If Student Are Selectted In Merit Round And Not Submit This Letter And Fees Of giving 
+Date So there Admission Are Canseled Automatically
+3.Pls Read All Information Clearly And Signature Of Paret Guaidinance And Collage Principal</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+            </Text41>
+            <Text44 Ref="8" type="Text" isKey="true">
+              <Border>Top;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>14.4,3.7,4.25,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>aafef8cbe49444fe8c0b491f2fa189fe</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text44</Name>
+              <Page isRef="4" />
+              <Parent isRef="5" />
+              <Text>Signature Of Principal</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text44>
+            <Text45 Ref="9" type="Text" isKey="true">
+              <Border>Top;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,3.7,4.25,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>8569db8a453349d08da513d8f64958b8</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text45</Name>
+              <Page isRef="4" />
+              <Parent isRef="5" />
+              <Text>Signature Of Student</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text45>
+            <EndPointPrimitive1 Ref="10" type="Stimulsoft.Report.Components.StiEndPointPrimitive" isKey="true">
+              <ClientRectangle>0,1.9,0,0</ClientRectangle>
+              <Name>EndPointPrimitive1</Name>
+              <Page isRef="4" />
+              <Parent isRef="5" />
+              <ReferenceToGuid>7de3ddb84caf4b8598044c68b75b2208</ReferenceToGuid>
+            </EndPointPrimitive1>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Name>PageFooterBand1</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+        </PageFooterBand1>
+        <GroupHeaderBand1 Ref="11" type="GroupHeaderBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,0.4,19,2.8</ClientRectangle>
+          <Components isList="true" count="3">
+            <Text2 Ref="12" type="Text" isKey="true">
+              <Border>All;Black;1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,1.8,19,1</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Calibri,11</Font>
+              <Guid>aca893fa459f4a75b5d638e310aaa035</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text2</Name>
+              <Page isRef="4" />
+              <Parent isRef="11" />
+              <Text>{View_StudentPrint.B_Add1}{View_StudentPrint.B_Add2}, {View_StudentPrint.B_City}, {View_StudentPrint.B_State}
+Phone no: {View_StudentPrint.B_PhNo}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+            </Text2>
+            <Text7 Ref="13" type="Text" isKey="true">
+              <Border>All;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Black</Brush>
+              <ClientRectangle>0,0,19,1</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,18,Bold</Font>
+              <Guid>a94e5e17a52d4a43b20391504605f2ca</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text7</Name>
+              <Page isRef="4" />
+              <Parent isRef="11" />
+              <Text>APPLICATION FORM FOR ADMISSION </Text>
+              <TextBrush>White</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text7>
+            <Text33 Ref="14" type="Text" isKey="true">
+              <Border>Top, Left, Right;Black;1;Solid;False;4;Black</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,1,19,0.8</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Calibri,14</Font>
+              <Guid>b14dc83c352348538e21cc004ea82cb3</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text33</Name>
+              <Page isRef="4" />
+              <Parent isRef="11" />
+              <Text>{View_StudentPrint.CName} ( {View_StudentPrint.BranchName} )</Text>
+              <TextBrush>[192:80:77]</TextBrush>
+              <TextQuality>Wysiwyg</TextQuality>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text33>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Name>GroupHeaderBand1</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+        </GroupHeaderBand1>
+        <DataBand1 Ref="15" type="DataBand" isKey="true">
+          <Border>None;Black;1;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,4,19,18.97</ClientRectangle>
+          <Components isList="true" count="64">
+            <Text8 Ref="16" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>2.72,4.92,3.68,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,10</Font>
+              <Guid>93cfb93726514096b5141f15e3a366a7</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text8</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.SCode}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text8>
+            <Text12 Ref="17" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.66,6.1,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>650f8df0f8e3471da6a3aa7c762d7fb5</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text12</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.StudentName}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text12>
+            <Text13 Ref="18" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>8.74,6.1,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>5573e20476f045fa87f50c4c761bc7de</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text13</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.FatherName}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text13>
+            <Text14 Ref="19" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>13.82,6.1,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>f5864d319f6542fcbdcc210edd39b9b2</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text14</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.MotherName}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text14>
+            <Text15 Ref="20" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.66,6.6,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>f19bd6cc64b34f79918acda7dcbbfc2f</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text15</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>(Surname)</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text15>
+            <Text16 Ref="21" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>8.74,6.6,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>7db4e68c24304907a7b423fdab092c15</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text16</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>(Father Name)</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text16>
+            <Text17 Ref="22" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>13.82,6.6,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>46bf8716a7254c72ac3c4fb048c04dda</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text17</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>(Mother Name)</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text17>
+            <Text19 Ref="23" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.66,7.37,15.24,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>b1ce132524964ccb9689ac9ef6850119</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text19</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.Add1}, {View_StudentPrint.Add2}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text19>
+            <Text20 Ref="24" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>8.71,9.33,2.25,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>24040f437e854e16b38546c2177910df</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text20</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>City :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text20>
+            <Text21 Ref="25" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>10.99,9.33,2.96,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>8563e76f8509450c92f844352cb500f0</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text21</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.City}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text21>
+            <Text22 Ref="26" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>8.74,8.33,2.25,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>09e8b4634ac04f379d59bf88c3ff11ae</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text22</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Pinc Code :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text22>
+            <Text23 Ref="27" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>10.99,8.33,2.98,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>a2e0ee829fbf4642a4d47df6e56f3b45</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text23</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.Pincode}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text23>
+            <Text24 Ref="28" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>14.22,8.33,2.63,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>951fa69954004ca48643bcd664876533</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text24</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Nationlity :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text24>
+            <Text25 Ref="29" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>16.66,8.33,2.23,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>1a13ef14b73543f187ac4b70afac7bc1</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text25</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.Nationality}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text25>
+            <Text27 Ref="30" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.66,9.29,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>18bcec91a0a148d99b2d0635f1a8ff10</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text27</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.Phono}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text27>
+            <Text29 Ref="31" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.59,8.29,4.91,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>2655d257acd24ecf99a71550ff42c152</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text29</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.Email}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text29>
+            <Text31 Ref="32" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.66,10.25,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>76916b4cbeec4eb4937259fe7fa72874</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text31</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.Mobno}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text31>
+            <Text32 Ref="33" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>8.74,10.25,2.25,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>ec6b11da888a467da0b1756e45ddcd84</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text32</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Gender :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text32>
+            <Text35 Ref="34" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.66,11.21,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>fb061390932b4bc591ec7d66afb00780</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text35</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.Reglion}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text35>
+            <Text36 Ref="35" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>8.74,11.21,2.25,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>0fe9357b42cb4a9589756cc1e2419023</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text36</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Category :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text36>
+            <Text39 Ref="36" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.66,12.18,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>1588990a68d84621b837a0931744d4f7</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text39</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.Dob}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="37" type="DateFormat" isKey="true">
+                <StringFormat>dd/MM/yyyy</StringFormat>
+              </TextFormat>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text39>
+            <Text40 Ref="38" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>8.74,12.18,2.25,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>2d48c81ba6614ca98979d8f9935562d5</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text40</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Status :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text40>
+            <Text42 Ref="39" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>14.29,9.18,2.49,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>71011956d8b844e28d821e9e98c6d395</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text42</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Blood Group :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text42>
+            <Text43 Ref="40" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>16.78,9.18,2.12,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,12,Bold</Font>
+              <Guid>123b0950df18449d925749c84bc46816</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text43</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.Blood}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text43>
+            <Text1 Ref="41" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>10.99,12.2,3.05,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>b1bd4edb8126408c8713f3fe1f2a79f7</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text1</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Pending</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text1>
+            <Image1 Ref="42" type="Image" isKey="true">
+              <Border>All;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>15.8,0.4,3,2.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <DataColumn>View_StudentPrint.Image</DataColumn>
+              <Name>Image1</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Stretch>True</Stretch>
+            </Image1>
+            <Text5 Ref="43" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>10.99,10.2,3.05,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>17d8b1e21eba4a62a1f459a0b0d3230a</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text5</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.Gender}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text5>
+            <Text3 Ref="44" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.18,4.92,2.54,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,10</Font>
+              <Guid>d2fcac54c6b5490c9102f7011e962d34</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text3</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Student Code :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text3>
+            <Text11 Ref="45" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.11,6.1,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>3cc8e7b1502e4c56ba890b429094e7cf</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text11</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Name of the Student :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text11>
+            <Text18 Ref="46" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.11,7.37,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>c0fd997c8a474bfb9e41bc4c8cea6320</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text18</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Address :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text18>
+            <Text26 Ref="47" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.11,9.29,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>62d73eae953541ec9b7e9846d65a6227</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text26</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Student Mobile No. :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text26>
+            <Text28 Ref="48" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.14,8.29,3.05,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>bac84268785f490ea598c0c4677f7d0d</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text28</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>E-mail (Student) :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text28>
+            <Text30 Ref="49" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.11,10.25,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>672d044f18994810a39821019d80de8c</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text30</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>(Father-Mobile) :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text30>
+            <Text34 Ref="50" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.11,11.21,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>4789d2c70cb94304bc41a440d2f45454</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text34</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Caste with Sub Caste :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text34>
+            <Text38 Ref="51" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.11,12.18,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>86521810658e4de8aa57c1a6d680d716</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text38</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Date of Birth :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text38>
+            <Text6 Ref="52" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>11,11.2,3.05,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>c05ed5d671614d06a81c9b4751eda144</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text6</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.Category}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text6>
+            <Text9 Ref="53" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>14.2,10.2,2.49,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>baa91febbcd3457185cf2ea3571f90b5</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text9</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>State :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text9>
+            <Text10 Ref="54" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>16.69,10.2,2.12,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,12,Bold</Font>
+              <Guid>841c21a38e21442eb7fc8e3c9d95ca3f</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text10</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.State}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text10>
+            <Text46 Ref="55" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>[173:193:217]</Brush>
+              <ClientRectangle>0,13.8,19,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,12,Bold</Font>
+              <Guid>394d0f1881df4f649c070d6a705c3857</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text46</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Course Information</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text46>
+            <Text47 Ref="56" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>1.95,14.8,3.56,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>27c66ea9eff74a81a468e761d6ac1734</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text47</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.Course}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="57" type="DateFormat" isKey="true">
+                <StringFormat>dd/MM/yyyy</StringFormat>
+              </TextFormat>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text47>
+            <Text48 Ref="58" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.11,14.8,1.76,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>dadacb76153243c7830488e31ba1f0df</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text48</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Course :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text48>
+            <Text54 Ref="59" type="Text" isKey="true">
+              <Border>Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>8.35,14.8,4.96,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11,Bold</Font>
+              <Guid>3b8df3ebd741430b9ce8acc59e8c5170</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text54</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.BoardName}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="60" type="DateFormat" isKey="true">
+                <StringFormat>dd/MM/yyyy</StringFormat>
+              </TextFormat>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text54>
+            <Text55 Ref="61" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>6,14.8,2.36,0.51</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,11</Font>
+              <Guid>d4e49690333b4e3ba4c028be38455536</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text55</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Board Name :</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text55>
+            <Text49 Ref="62" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,15.9,4.77,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,12,Bold</Font>
+              <Guid>fb3d84b836224b15997ca522cfefebbe</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text49</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>School Name</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text49>
+            <Text50 Ref="63" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5,15.9,2.56,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,12,Bold</Font>
+              <Guid>6b84db3d72c5436781d2b8294eff07ee</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text50</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Year</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text50>
+            <Text51 Ref="64" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>7.6,15.9,2.96,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,12,Bold</Font>
+              <Guid>fd7a31d7e19247c9a44453a7fedb616a</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text51</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Seat No</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text51>
+            <Text52 Ref="65" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>10.6,15.9,2.77,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,12,Bold</Font>
+              <Guid>97427e8bda504f46be51620eb3a12ed0</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text52</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Total Mark</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text52>
+            <Text53 Ref="66" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>13.4,15.9,2.76,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,12,Bold</Font>
+              <Guid>9e100c4600d14b97937a29b6531971af</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text53</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Obt Mark</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text53>
+            <Text56 Ref="67" type="Text" isKey="true">
+              <Border>All;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>16.2,15.9,2.56,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,12,Bold</Font>
+              <Guid>a8dfc11f426e48bd9d1cc749a2572a37</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text56</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Percentage</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text56>
+            <Text57 Ref="68" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,16.6,4.77,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,10</Font>
+              <Guid>fc528f8300a5453684be8d6e6186dd27</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text57</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.SSchoolName}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text57>
+            <Text58 Ref="69" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5,16.6,2.56,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,10</Font>
+              <Guid>4ac8029262764dd28ecf55afc9522c44</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text58</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{Year(View_StudentPrint.SSCYear)}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text58>
+            <Text59 Ref="70" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>7.6,16.6,2.96,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,10</Font>
+              <Guid>6748a1c1c4334e9297ea3b02dd75cc5c</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text59</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.SSeatNo}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text59>
+            <Text60 Ref="71" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>10.6,16.6,2.77,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,10</Font>
+              <Guid>8924d153699c47ef850968a93b2d5fbf</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text60</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.HTotalMark}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text60>
+            <Text61 Ref="72" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>13.4,16.6,2.76,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,10</Font>
+              <Guid>f23d34270b444bf480a17b96095f8ac6</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text61</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.HObtMark}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text61>
+            <Text62 Ref="73" type="Text" isKey="true">
+              <Border>All;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>16.2,16.6,2.56,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,10</Font>
+              <Guid>fe2e1ddb473a44879c99bf6627162fdf</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text62</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.HSCPer}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text62>
+            <Text63 Ref="74" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,17.3,4.77,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,10</Font>
+              <Guid>c00dc62d8047453fac48818639713c15</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text63</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.HSchoolName}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text63>
+            <Text64 Ref="75" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5,17.3,2.56,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,10</Font>
+              <Guid>550e04b6a8b44e829c55b9f8fcf004e5</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text64</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{Year(View_StudentPrint.HSCYear)}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text64>
+            <Text65 Ref="76" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>7.6,17.3,2.96,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,10</Font>
+              <Guid>c8d0fab2b05c465189042d3bb81de053</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text65</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.HSeatNo}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text65>
+            <Text66 Ref="77" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>10.6,17.3,2.77,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,10</Font>
+              <Guid>2b12bab97ed44374b0f6211e2a2e3c4a</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text66</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.HTotalMark}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text66>
+            <Text67 Ref="78" type="Text" isKey="true">
+              <Border>Top, Left, Bottom;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>13.4,17.3,2.76,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,10</Font>
+              <Guid>e8776bbf1bf6463d903dee32f12f50ec</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text67</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.HObtMark}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text67>
+            <Text68 Ref="79" type="Text" isKey="true">
+              <Border>All;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>16.2,17.3,2.56,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,10</Font>
+              <Guid>7bdacd441b2b4d98aa80f4f8c6c9db1e</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text68</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>{View_StudentPrint.HSCPer}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text68>
+            <Text4 Ref="80" type="Text" isKey="true">
+              <Border>None;[105:105:105];1;Solid;False;4;[105:105:105]</Border>
+              <Brush>[173:193:217]</Brush>
+              <ClientRectangle>0,3.4,19,0.71</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Cambria,12,Bold</Font>
+              <Guid>3752c4c5afcf49f49350ec4fcb37eaa5</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text4</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <Text>Student Information</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text4>
+            <HorizontalLinePrimitive1 Ref="81" type="HorizontalLinePrimitive" isKey="true">
+              <ClientRectangle>3.66,6.6,15.24,0.0254</ClientRectangle>
+              <Color>DimGray</Color>
+              <EndCap Ref="82" type="Cap" isKey="true">
+                <Color>Black</Color>
+              </EndCap>
+              <Guid>e92e2f3cfbf445458d7bf761807afdc8</Guid>
+              <Name>HorizontalLinePrimitive1</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <StartCap Ref="83" type="Cap" isKey="true">
+                <Color>Black</Color>
+              </StartCap>
+            </HorizontalLinePrimitive1>
+            <StartPointPrimitive1 Ref="84" type="Stimulsoft.Report.Components.StiStartPointPrimitive" isKey="true">
+              <ClientRectangle>0,17.8,0,0</ClientRectangle>
+              <Name>StartPointPrimitive1</Name>
+              <Page isRef="4" />
+              <Parent isRef="15" />
+              <ReferenceToGuid>7de3ddb84caf4b8598044c68b75b2208</ReferenceToGuid>
+            </StartPointPrimitive1>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataRelationName isNull="true" />
+          <DataSourceName>View_StudentPrint</DataSourceName>
+          <Filters isList="true" count="0" />
+          <Guid>87f3358560cd43b8b4b6e34eb1ce1988</Guid>
+          <Name>DataBand1</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+          <Sort isList="true" count="0" />
+        </DataBand1>
+        <VerticalLinePrimitive1 Ref="85" type="VerticalLinePrimitive" isKey="true">
+          <ClientRectangle>0,21.8,0.0254,3.4</ClientRectangle>
+          <Color>Black</Color>
+          <EndCap Ref="86" type="Cap" isKey="true">
+            <Color>Black</Color>
+          </EndCap>
+          <Guid>7de3ddb84caf4b8598044c68b75b2208</Guid>
+          <Name>VerticalLinePrimitive1</Name>
+          <Page isRef="4" />
+          <Parent isRef="4" />
+          <StartCap Ref="87" type="Cap" isKey="true">
+            <Color>Black</Color>
+          </StartCap>
+        </VerticalLinePrimitive1>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>895d3fc828d94c419fa4957d5f955d35</Guid>
+      <Margins>1,1,1,1</Margins>
+      <Name>Page1</Name>
+      <PageHeight>29.7</PageHeight>
+      <PageWidth>21</PageWidth>
+      <PaperSize>A4</PaperSize>
+      <Report isRef="0" />
+      <Watermark Ref="88" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
+        <Font>Arial,100</Font>
+        <TextBrush>[50:0:0:0]</TextBrush>
+      </Watermark>
+    </Page1>
+  </Pages>
+  <PrinterSettings Ref="89" type="Stimulsoft.Report.Print.StiPrinterSettings" isKey="true" />
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Report</ReportAlias>
+  <ReportChanged>2/25/2024 4:08:06 PM</ReportChanged>
+  <ReportCreated>2/9/2024 12:27:48 AM</ReportCreated>
+  <ReportFile>E:\AdmissonMS\AdmissonMS\Report\RagistractionLetter1.mrt</ReportFile>
+  <ReportGuid>342b08a25ebc41fbaecf166b205b4230</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Centimeters</ReportUnit>
+  <ReportVersion>2012.2.1304</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+        }
+
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>

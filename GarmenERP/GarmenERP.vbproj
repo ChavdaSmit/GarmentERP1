@@ -1,0 +1,1035 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C049B4F0-4E2B-4526-B809-07E5C689D269}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>GarmentERP.My.MyApplication</StartupObject>
+    <RootNamespace>GarmentERP</RootNamespace>
+    <AssemblyName>GarmentERP</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>GarmentERP.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>GarmentERP.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Rangeela.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>false</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AngleSharp, Version=1.1.2.0, Culture=neutral, PublicKeyToken=e83494dcdc6d31ea, processorArchitecture=MSIL">
+      <HintPath>..\packages\AngleSharp.1.1.2\lib\net472\AngleSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Charts.Designer.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Charts.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.CodeParser.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Dashboard.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Dashboard.v17.1.Win, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.DataAccess.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.DataAccess.v17.1.UI, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Diagram.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Map.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Mvvm.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Office.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Pdf.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Pdf.v17.1.Drawing, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.PivotGrid.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v17.1.Export, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Sparkline.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.SpellChecker.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.TreeMap.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v17.1.UI, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Charts.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Core.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Docking.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.DocumentViewer.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Grid.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Grid.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Layout.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.LayoutControl.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Printing.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.PropertyGrid.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Ribbon.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.RichEdit.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpf.Scheduler.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpo.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpo.v17.1.Extensions, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraBars.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v17.1.Extensions, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v17.1.UI, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v17.1.Wizard, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraDiagram.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGauges.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGauges.v17.1.Presets, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGauges.v17.1.Win, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGrid.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraMap.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraNavBar.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPivotGrid.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPrinting.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v17.1.Extensions, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraRichEdit.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraRichEdit.v17.1.Extensions, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraScheduler.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v17.1.Core, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v17.1.Extensions, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v17.1.Reporting, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v17.1.Reporting.Extensions, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraSpellChecker.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraSpreadsheet.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeList.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeMap.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraVerticalGrid.v17.1, Version=17.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="Google.Apis, Version=1.69.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.1.69.0\lib\net462\Google.Apis.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Auth, Version=1.69.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.Auth.1.69.0\lib\net462\Google.Apis.Auth.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Core, Version=1.69.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.Core.1.69.0\lib\net462\Google.Apis.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Drive.v3, Version=1.69.0.3703, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.Drive.v3.1.69.0.3703\lib\net462\Google.Apis.Drive.v3.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2, Version=2.0.4.6, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.6\lib\net48\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib, Version=1.4.2.13, Culture=neutral, PublicKeyToken=1b03e6acf1164f73, processorArchitecture=MSIL">
+      <HintPath>..\packages\SharpZipLib.1.4.2\lib\netstandard2.0\ICSharpCode.SharpZipLib.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.8.0.0\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Registry, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Win32.Registry.5.0.0\lib\net461\Microsoft.Win32.Registry.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="Stimulsoft.Base, Version=2012.2.1304.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL" />
+    <Reference Include="Stimulsoft.Controls, Version=2012.2.1304.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL" />
+    <Reference Include="Stimulsoft.Controls.Win, Version=2012.2.1304.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL" />
+    <Reference Include="Stimulsoft.Editor, Version=2012.2.1304.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL" />
+    <Reference Include="Stimulsoft.Report, Version=2012.2.1304.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL" />
+    <Reference Include="Stimulsoft.Report.Check, Version=2012.2.1304.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL" />
+    <Reference Include="Stimulsoft.Report.Design, Version=2012.2.1304.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL" />
+    <Reference Include="Stimulsoft.Report.Helper, Version=2012.2.1304.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL" />
+    <Reference Include="Stimulsoft.Report.Win, Version=2012.2.1304.0, Culture=neutral, PublicKeyToken=ebe6666cba19647a, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Annotations, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ComponentModel.Annotations.5.0.0\lib\net461\System.ComponentModel.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.AccessControl, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.AccessControl.5.0.0\lib\net461\System.Security.AccessControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal.Windows, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Principal.Windows.5.0.0\lib\net461\System.Security.Principal.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Speech" />
+    <Reference Include="System.Text.Encoding.CodePages, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encoding.CodePages.6.0.0\lib\net461\System.Text.Encoding.CodePages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.8.0.0\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.8.0.0\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="WebDriver, Version=4.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Selenium.WebDriver.4.23.0\lib\netstandard2.0\WebDriver.dll</HintPath>
+    </Reference>
+    <Reference Include="WebDriver.Support, Version=4.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Selenium.Support.4.23.0\lib\netstandard2.0\WebDriver.Support.dll</HintPath>
+    </Reference>
+    <Reference Include="WebDriverManager, Version=2.17.5.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\WebDriverManager.2.17.5\lib\net472\WebDriverManager.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Entry\FrmCuttingMaster.Designer.vb">
+      <DependentUpon>FrmCuttingMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Entry\FrmCuttingMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Entry\FrmDebitNote.Designer.vb">
+      <DependentUpon>FrmDebitNote.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Entry\FrmDebitNote.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Entry\FrmMillMaster.Designer.vb">
+      <DependentUpon>FrmMillMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Entry\FrmMillMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ClassFiles\AMSConnClass.vb" />
+    <Compile Include="ClassFiles\NotWork.vb" />
+    <Compile Include="ClassFiles\MoGenral.vb" />
+    <Compile Include="DataSet1.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet1.vb">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Entry\FrmDocument.Designer.vb">
+      <DependentUpon>FrmDocument.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Entry\FrmDocument.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Entry\FrmHelpGSTVerify.Designer.vb">
+      <DependentUpon>FrmHelpGSTVerify.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Entry\FrmHelpGSTVerify.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Entry\FrmPurchaseMaster.Designer.vb">
+      <DependentUpon>FrmPurchaseMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Entry\FrmPurchaseMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Entry\FrmSales_Barcode.Designer.vb">
+      <DependentUpon>FrmSales_Barcode.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Entry\FrmSales_Barcode.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Entry\FrmWorkIssueReturn.Designer.vb">
+      <DependentUpon>FrmWorkIssueReturn.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Entry\FrmWorkIssueReturn.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.vb">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMDI_Garment.Designer.vb">
+      <DependentUpon>FrmMDI_Garment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMDI_Garment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Help\FrmHelpMaterial.Designer.vb">
+      <DependentUpon>FrmHelpMaterial.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Help\FrmHelpMaterial.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Help\FrmHelpItemMaster.Designer.vb">
+      <DependentUpon>FrmHelpItemMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Help\FrmHelpItemMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Help\FrmHelpItemReturn.Designer.vb">
+      <DependentUpon>FrmHelpItemReturn.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Help\FrmHelpItemReturn.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Help\FrmHelpLedgerMaster.Designer.vb">
+      <DependentUpon>FrmHelpLedgerMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Help\FrmHelpLedgerMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Help\FrmHelpWhatsApp_Code.Designer.vb">
+      <DependentUpon>FrmHelpWhatsApp_Code.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Help\FrmHelpWhatsApp_Code.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Help\FrmHelpUPI.Designer.vb">
+      <DependentUpon>FrmHelpUPI.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Help\FrmHelpUPI.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Help\FrmHelpWhatsApp_QR.Designer.vb">
+      <DependentUpon>FrmHelpWhatsApp_QR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Help\FrmHelpWhatsApp_QR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Help\FrmMessage.Designer.vb">
+      <DependentUpon>FrmMessage.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Help\FrmMessage.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Help\FrmOTPVerify.Designer.vb">
+      <DependentUpon>FrmOTPVerify.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Help\FrmOTPVerify.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Help\FrmTrialAndRegister.Designer.vb">
+      <DependentUpon>FrmTrialAndRegister.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Help\FrmTrialAndRegister.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Help\startup.Designer.vb">
+      <DependentUpon>startup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Help\startup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profile\FrmEmployee.Designer.vb">
+      <DependentUpon>FrmEmployee.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Profile\FrmEmployee.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profile\FrmExpence.Designer.vb">
+      <DependentUpon>FrmExpence.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Profile\FrmExpence.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profile\FrmGroupMaster_DX.Designer.vb">
+      <DependentUpon>FrmGroupMaster_DX.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Profile\FrmGroupMaster_DX.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profile\FrmMaterialMaster.Designer.vb">
+      <DependentUpon>FrmMaterialMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Profile\FrmMaterialMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profile\FrmCustomerMaster.Designer.vb">
+      <DependentUpon>FrmCustomerMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Profile\FrmCustomerMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profile\FrmPatternMaster.Designer.vb">
+      <DependentUpon>FrmPatternMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Profile\FrmPatternMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profile\FrmProcessMaster.Designer.vb">
+      <DependentUpon>FrmProcessMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Profile\FrmProcessMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profile\FrmUserMaster.Designer.vb">
+      <DependentUpon>FrmUserMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Profile\FrmUserMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profile\FrmVendorMaster.Designer.vb">
+      <DependentUpon>FrmVendorMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Profile\FrmVendorMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMDIUser.Designer.vb">
+      <DependentUpon>FrmMDIUser.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMDIUser.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.vb">
+      <DependentUpon>Login.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Login.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profile\FrmBranchMaster.Designer.vb">
+      <DependentUpon>FrmBranchMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Profile\FrmBranchMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profile\FrmCashbank.Designer.vb">
+      <DependentUpon>FrmCashbank.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Profile\FrmCashbank.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profile\FrmComapnyMaster.Designer.vb">
+      <DependentUpon>FrmComapnyMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Profile\FrmComapnyMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Finance\FrmCashBankTrans.Designer.vb">
+      <DependentUpon>FrmCashBankTrans.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Finance\FrmCashBankTrans.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Finance\FrmJournal.Designer.vb">
+      <DependentUpon>FrmJournal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Finance\FrmJournal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Finance\FrmPartyPayment.Designer.vb">
+      <DependentUpon>FrmPartyPayment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Finance\FrmPartyPayment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Finance\FrmCustomerRecipt.Designer.vb">
+      <DependentUpon>FrmCustomerRecipt.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Finance\FrmCustomerRecipt.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Profile\FrmWorkerRateMaster.Designer.vb">
+      <DependentUpon>FrmWorkerRateMaster.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Profile\FrmWorkerRateMaster.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User Rights\FrmFormRights.Designer.vb">
+      <DependentUpon>FrmFormRights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="User Rights\FrmFormRights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User Rights\FrmMiscMasteRights.Designer.vb">
+      <DependentUpon>FrmMiscMasteRights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="User Rights\FrmMiscMasteRights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User Rights\FrmSettingRights.Designer.vb">
+      <DependentUpon>FrmSettingRights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="User Rights\FrmSettingRights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\FrmChangePassword.Designer.vb">
+      <DependentUpon>FrmChangePassword.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\FrmChangePassword.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\FrmSettings.Designer.vb">
+      <DependentUpon>FrmSettings.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\FrmSettings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Utility\FrmBarcodeLabel.Designer.vb">
+      <DependentUpon>FrmBarcodeLabel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Utility\FrmBarcodeLabel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FrmAccountReport.Designer.vb">
+      <DependentUpon>FrmAccountReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="View\FrmAccountReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FrmCounter.Designer.vb">
+      <DependentUpon>FrmCounter.vb</DependentUpon>
+    </Compile>
+    <Compile Include="View\FrmCounter.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FrmDaybookReport.Designer.vb">
+      <DependentUpon>FrmDaybookReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="View\FrmDaybookReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FrmGSTReport.Designer.vb">
+      <DependentUpon>FrmGSTReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="View\FrmGSTReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FrmMillReport.Designer.vb">
+      <DependentUpon>FrmMillReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="View\FrmMillReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FrmOutstanding.Designer.vb">
+      <DependentUpon>FrmOutstanding.vb</DependentUpon>
+    </Compile>
+    <Compile Include="View\FrmOutstanding.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FrmPurchaseReport.Designer.vb">
+      <DependentUpon>FrmPurchaseReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="View\FrmPurchaseReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FrmReportViewer_Stimul.designer.vb">
+      <DependentUpon>FrmReportViewer_Stimul.vb</DependentUpon>
+    </Compile>
+    <Compile Include="View\FrmReportViewer_Stimul.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FrmSaleReport.Designer.vb">
+      <DependentUpon>FrmSaleReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="View\FrmSaleReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FrmStockStatement.Designer.vb">
+      <DependentUpon>FrmStockStatement.vb</DependentUpon>
+    </Compile>
+    <Compile Include="View\FrmStockStatement.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FrmDashboard.Designer.vb">
+      <DependentUpon>FrmDashboard.vb</DependentUpon>
+    </Compile>
+    <Compile Include="View\FrmDashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WaitForm1.Designer.vb">
+      <DependentUpon>WaitForm1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="WaitForm1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Entry\FrmCuttingMaster.resx">
+      <DependentUpon>FrmCuttingMaster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Entry\FrmDebitNote.resx">
+      <DependentUpon>FrmDebitNote.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Entry\FrmDocument.resx">
+      <DependentUpon>FrmDocument.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Entry\FrmHelpGSTVerify.resx">
+      <DependentUpon>FrmHelpGSTVerify.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Entry\FrmMillMaster.resx">
+      <DependentUpon>FrmMillMaster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Entry\FrmPurchaseMaster.resx">
+      <DependentUpon>FrmPurchaseMaster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Entry\FrmSales_Barcode.resx">
+      <DependentUpon>FrmSales_Barcode.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Entry\FrmWorkIssueReturn.resx">
+      <DependentUpon>FrmWorkIssueReturn.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMDI_Garment.resx">
+      <DependentUpon>FrmMDI_Garment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\FrmHelpMaterial.resx">
+      <DependentUpon>FrmHelpMaterial.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\FrmHelpItemMaster.resx">
+      <DependentUpon>FrmHelpItemMaster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\FrmHelpItemReturn.resx">
+      <DependentUpon>FrmHelpItemReturn.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\FrmHelpLedgerMaster.resx">
+      <DependentUpon>FrmHelpLedgerMaster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\FrmHelpWhatsApp_Code.aa-ER.resx">
+      <DependentUpon>FrmHelpWhatsApp_Code.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\FrmHelpWhatsApp_Code.agq.resx">
+      <DependentUpon>FrmHelpWhatsApp_Code.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\FrmHelpWhatsApp_Code.resx">
+      <DependentUpon>FrmHelpWhatsApp_Code.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\FrmHelpUPI.resx">
+      <DependentUpon>FrmHelpUPI.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\FrmHelpWhatsApp_QR.aa-ER.resx">
+      <DependentUpon>FrmHelpWhatsApp_QR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\FrmHelpWhatsApp_QR.agq.resx">
+      <DependentUpon>FrmHelpWhatsApp_QR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\FrmHelpWhatsApp_QR.resx">
+      <DependentUpon>FrmHelpWhatsApp_QR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\FrmMessage.resx">
+      <DependentUpon>FrmMessage.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\FrmOTPVerify.resx">
+      <DependentUpon>FrmOTPVerify.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\FrmTrialAndRegister.resx">
+      <DependentUpon>FrmTrialAndRegister.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help\startup.resx">
+      <DependentUpon>startup.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="Profile\FrmEmployee.resx">
+      <DependentUpon>FrmEmployee.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profile\FrmExpence.resx">
+      <DependentUpon>FrmExpence.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profile\FrmGroupMaster_DX.resx">
+      <DependentUpon>FrmGroupMaster_DX.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profile\FrmMaterialMaster.resx">
+      <DependentUpon>FrmMaterialMaster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profile\FrmCustomerMaster.resx">
+      <DependentUpon>FrmCustomerMaster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profile\FrmPatternMaster.resx">
+      <DependentUpon>FrmPatternMaster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profile\FrmProcessMaster.resx">
+      <DependentUpon>FrmProcessMaster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profile\FrmUserMaster.resx">
+      <DependentUpon>FrmUserMaster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profile\FrmVendorMaster.resx">
+      <DependentUpon>FrmVendorMaster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMDIUser.resx">
+      <DependentUpon>FrmMDIUser.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profile\FrmBranchMaster.resx">
+      <DependentUpon>FrmBranchMaster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profile\FrmCashbank.resx">
+      <DependentUpon>FrmCashbank.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profile\FrmComapnyMaster.resx">
+      <DependentUpon>FrmComapnyMaster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Finance\FrmCashBankTrans.resx">
+      <DependentUpon>FrmCashBankTrans.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Finance\FrmJournal.resx">
+      <DependentUpon>FrmJournal.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Finance\FrmPartyPayment.resx">
+      <DependentUpon>FrmPartyPayment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Finance\FrmCustomerRecipt.resx">
+      <DependentUpon>FrmCustomerRecipt.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Profile\FrmWorkerRateMaster.resx">
+      <DependentUpon>FrmWorkerRateMaster.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Rights\FrmFormRights.resx">
+      <DependentUpon>FrmFormRights.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Rights\FrmMiscMasteRights.resx">
+      <DependentUpon>FrmMiscMasteRights.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Rights\FrmSettingRights.resx">
+      <DependentUpon>FrmSettingRights.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\FrmChangePassword.aa-DJ.resx">
+      <DependentUpon>FrmChangePassword.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\FrmChangePassword.mgo-CM.resx">
+      <DependentUpon>FrmChangePassword.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\FrmChangePassword.resx">
+      <DependentUpon>FrmChangePassword.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\FrmSettings.resx">
+      <DependentUpon>FrmSettings.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Utility\FrmBarcodeLabel.resx">
+      <DependentUpon>FrmBarcodeLabel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FrmAccountReport.resx">
+      <DependentUpon>FrmAccountReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FrmCounter.resx">
+      <DependentUpon>FrmCounter.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FrmDaybookReport.resx">
+      <DependentUpon>FrmDaybookReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FrmGSTReport.resx">
+      <DependentUpon>FrmGSTReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FrmMillReport.resx">
+      <DependentUpon>FrmMillReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FrmOutstanding.resx">
+      <DependentUpon>FrmOutstanding.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FrmPurchaseReport.resx">
+      <DependentUpon>FrmPurchaseReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FrmReportViewer_Stimul.resx">
+      <DependentUpon>FrmReportViewer_Stimul.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FrmSaleReport.resx">
+      <DependentUpon>FrmSaleReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FrmStockStatement.resx">
+      <DependentUpon>FrmStockStatement.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FrmDashboard.resx">
+      <DependentUpon>FrmDashboard.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WaitForm1.resx">
+      <DependentUpon>WaitForm1.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="DataSet1.xsc">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet1.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="DataSet1.xss">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Images\CWMRegistrationForm_Main.pdf" />
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Report\RagistractionLetter1.mrt" />
+    <None Include="Resources\desktop.ini" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Images\1218721_account_executive_manager_user_icon.png" />
+    <Content Include="Images\3319637_bank_building_government_panteon_icon %281%29.png" />
+    <Content Include="Images\3319637_bank_building_government_panteon_icon.ico" />
+    <Content Include="Images\3319637_bank_building_government_panteon_icon.png" />
+    <Content Include="Images\4137161_building_construction_industry_setting_icon.ico" />
+    <Content Include="Images\4288564_banking_business_cash_income_money_icon.ico" />
+    <Content Include="Images\5027865_dollar_investor_money_icon.ico" />
+    <Content Include="Images\7261_lock_login_manager_private_register_icon.png" />
+    <Content Include="Images\Admin-bg.jpeg" />
+    <Content Include="Images\Admin-Logo.jpeg" />
+    <Content Include="Images\bca.jpg" />
+    <Content Include="Images\bg.jpg" />
+    <Content Include="Images\clgLogo.jpg" />
+    <Content Include="Images\download.jpg" />
+    <Content Include="Images\image.jpg" />
+    <Content Include="Images\images %281%29.jpg" />
+    <Content Include="Images\images.jpg" />
+    <Content Include="Images\maxresdefault.jpg" />
+    <None Include="Resources\add_16x16.png" />
+    <None Include="Resources\add_16x161.png" />
+    <None Include="Resources\trash_16x16.png" />
+    <None Include="Resources\trash_16x161.png" />
+    <None Include="Resources\add_16x162.png" />
+    <None Include="Images\Preloader3.gif" />
+    <Content Include="Rangeela.ico" />
+    <Content Include="Resources\32px-crystal_clear_action_decrypted.png" />
+    <Content Include="Resources\38.png" />
+    <Content Include="Resources\42a.png" />
+    <Content Include="Resources\60.png" />
+    <Content Include="Resources\78.png" />
+    <Content Include="Resources\86.png" />
+    <Content Include="Resources\93.png" />
+    <Content Include="Resources\About-me-icon.png" />
+    <Content Include="Resources\account_and_control_w.png" />
+    <Content Include="Resources\Actions-appointment-new-icon.png" />
+    <Content Include="Resources\Actions-document-edit-icon.png" />
+    <Content Include="Resources\add.png" />
+    <Content Include="Resources\addnewdatasource_16x16.png" />
+    <Content Include="Resources\alignhorizontalbottom2_16x16.png" />
+    <Content Include="Resources\alignhorizontalcenter2_16x16.png" />
+    <Content Include="Resources\alignverticalcenter2_16x16.png" />
+    <Content Include="Resources\apply_32x32.png" />
+    <Content Include="Resources\Appointment1.png" />
+    <Content Include="Resources\arrow_right_double.png" />
+    <Content Include="Resources\article_16x16.png" />
+    <Content Include="Resources\backward_16x16.png" />
+    <Content Include="Resources\backward_16x161.png" />
+    <Content Include="Resources\backward_32x32.png" />
+    <Content Include="Resources\bar_16x16.png" />
+    <Content Include="Resources\bubble_16x16.png" />
+    <Content Include="Resources\buy.png" />
+    <Content Include="Resources\calendar_milestones-128.png" />
+    <Content Include="Resources\cancel.png" />
+    <Content Include="Resources\cancel_32x32.png" />
+    <Content Include="Resources\cash_stack_add.png" />
+    <Content Include="Resources\chart_16x16.png" />
+    <Content Include="Resources\close.png" />
+    <Content Include="Resources\close_32x32.png" />
+    <Content Include="Resources\cloud-sync.png" />
+    <Content Include="Resources\coin_stacks_copper_remove.png" />
+    <Content Include="Resources\contentarrangeinrows_32x32.png" />
+    <Content Include="Resources\currency_16x16.png" />
+    <Content Include="Resources\Customer48.png" />
+    <Content Include="Resources\customer_32x32.png" />
+    <Content Include="Resources\customer_32x321.png" />
+    <Content Include="Resources\customer_32x322.png" />
+    <Content Include="Resources\Cutting.png" />
+    <Content Include="Resources\dashboard.png" />
+    <Content Include="Resources\data-apply-icon.png" />
+    <Content Include="Resources\da_folder.png" />
+    <Content Include="Resources\delete.png" />
+    <Content Include="Resources\Done28.png" />
+    <Content Include="Resources\download.png" />
+    <Content Include="Resources\drilldownonseries_chart_16x16.png" />
+    <Content Include="Resources\edit.png" />
+    <Content Include="Resources\emblem_sales.png" />
+    <Content Include="Resources\entry_add.png" />
+    <Content Include="Resources\Error-icon.png" />
+    <Content Include="Resources\export.png" />
+    <Content Include="Resources\feature_32x32.png" />
+    <Content Include="Resources\forms.png" />
+    <Content Include="Resources\forms1.png" />
+    <Content Include="Resources\forward_16x16.png" />
+    <Content Include="Resources\forward_32x32.png" />
+    <Content Include="Resources\gear.png" />
+    <Content Include="Resources\get_info.png" />
+    <Content Include="Resources\group.png" />
+    <Content Include="Resources\gtk-add.png" />
+    <Content Include="Resources\gtk-goto-first-rtl.png" />
+    <Content Include="Resources\gtk-goto-last-rtl.png" />
+    <Content Include="Resources\height.png" />
+    <Content Include="Resources\if_Finance_saving_1889200.png" />
+    <Content Include="Resources\invoice.png" />
+    <Content Include="Resources\invoice1.png" />
+    <Content Include="Resources\key.png" />
+    <Content Include="Resources\kpi_32x32.png" />
+    <Content Include="Resources\kpi_32x321.png" />
+    <Content Include="Resources\listbullets_32x32.png" />
+    <Content Include="Resources\live_journal.png" />
+    <Content Include="Resources\mail_16x16.png" />
+    <Content Include="Resources\moleskine_green.png" />
+    <Content Include="Resources\numbers-black-icon.png" />
+    <Content Include="Resources\Order48.png" />
+    <Content Include="Resources\packageproduct_16x16.png" />
+    <Content Include="Resources\palette_32x32.png" />
+    <Content Include="Resources\pencil.png" />
+    <Content Include="Resources\pie-chart-graph-icon.png" />
+    <Content Include="Resources\preferences_desktop_theme.png" />
+    <Content Include="Resources\print.png" />
+    <Content Include="Resources\process.png" />
+    <Content Include="Resources\process1.png" />
+    <Content Include="Resources\process2.png" />
+    <Content Include="Resources\rangebar_16x16.png" />
+    <Content Include="Resources\refresh2_32x32.png" />
+    <Content Include="Resources\removeitem_16x16.png" />
+    <Content Include="Resources\remove_16.png" />
+    <Content Include="Resources\report.png" />
+    <Content Include="Resources\report48.png" />
+    <Content Include="Resources\report_check.png" />
+    <Content Include="Resources\right_icon.gif" />
+    <Content Include="Resources\rupee_indian_16.png" />
+    <Content Include="Resources\salary.png" />
+    <Content Include="Resources\salary1.png" />
+    <Content Include="Resources\sales.png" />
+    <Content Include="Resources\save.png" />
+    <Content Include="Resources\sh8-128.png" />
+    <Content Include="Resources\shelf.png" />
+    <Content Include="Resources\shopping_cart.png" />
+    <Content Include="Resources\shopping_full.png" />
+    <Content Include="Resources\sms.png" />
+    <Content Include="Resources\summer_user.png" />
+    <Content Include="Resources\today_16x16.png" />
+    <Content Include="Resources\upload.png" />
+    <Content Include="Resources\upload_16.png" />
+    <Content Include="Resources\Users-icon.png" />
+    <Content Include="Resources\utilities_folder.png" />
+    <Content Include="Resources\view_detailed.png" />
+    <Content Include="Resources\WhatsApp Image 2023-11-29 at 5.39.53 AM.jpeg" />
+    <Content Include="Resources\WhatsappBlue.png" />
+    <Content Include="Resources\wrench.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Selenium.WebDriver.4.23.0\build\Selenium.WebDriver.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Selenium.WebDriver.4.23.0\build\Selenium.WebDriver.targets'))" />
+    <Error Condition="!Exists('..\packages\Selenium.WebDriver.ChromeDriver.135.0.7049.8400\build\Selenium.WebDriver.ChromeDriver.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Selenium.WebDriver.ChromeDriver.135.0.7049.8400\build\Selenium.WebDriver.ChromeDriver.targets'))" />
+  </Target>
+  <Import Project="..\packages\Selenium.WebDriver.4.23.0\build\Selenium.WebDriver.targets" Condition="Exists('..\packages\Selenium.WebDriver.4.23.0\build\Selenium.WebDriver.targets')" />
+  <Import Project="..\packages\Selenium.WebDriver.ChromeDriver.135.0.7049.8400\build\Selenium.WebDriver.ChromeDriver.targets" Condition="Exists('..\packages\Selenium.WebDriver.ChromeDriver.135.0.7049.8400\build\Selenium.WebDriver.ChromeDriver.targets')" />
+</Project>

@@ -1,0 +1,228 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="0" />
+    <Databases isList="true" count="0" />
+    <DataSources isList="true" count="1">
+      <BarCode Ref="2" type="DataTableSource" isKey="true">
+        <Alias>BarCode</Alias>
+        <Columns isList="true" count="20">
+          <value>ItemId,System.Int32</value>
+          <value>Code,System.String</value>
+          <value>BarCode,System.String</value>
+          <value>ItemName,System.String</value>
+          <value>Description,System.String</value>
+          <value>ItemType,System.String</value>
+          <value>Category,System.String</value>
+          <value>Unit,System.String</value>
+          <value>HSNCode,System.String</value>
+          <value>OPStock,System.String</value>
+          <value>PurchasePrice,System.Int32</value>
+          <value>MRP,System.Int32</value>
+          <value>SalesPrice,System.Int32</value>
+          <value>MfgBy,System.String</value>
+          <value>Remark,System.String</value>
+          <value>Color,System.String</value>
+          <value>CName,System.String</value>
+          <value>SKUId,System.String</value>
+          <value>Size,System.String</value>
+          <value>CatelogId,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Name>BarCode</Name>
+        <NameInSource>BarCode</NameInSource>
+      </BarCode>
+    </DataSources>
+    <Relations isList="true" count="0" />
+    <Report isRef="0" />
+    <Variables isList="true" count="1">
+      <value>,BranchId,BranchId,System.String,,False,False</value>
+    </Variables>
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page2 Ref="3" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Components isList="true" count="1">
+        <DataBand2 Ref="4" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,0.2,2.84,1.67</ClientRectangle>
+          <Components isList="true" count="7">
+            <Text12 Ref="5" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0.6,1.51,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Verdana,12</Font>
+              <Guid>0664b0baac3146f68b9ae34e7b1fdfae</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text12</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>Size: {BarCode.Size}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text12>
+            <Text14 Ref="6" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0.32,1.3,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Verdana,12</Font>
+              <Guid>15c4940ed0da49768bad45742aba2197</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text14</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>Pattern: {BarCode.Code}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text14>
+            <BarCode2 Ref="7" type="Stimulsoft.Report.BarCodes.StiBarCode" isKey="true">
+              <BackColor>Transparent</BackColor>
+              <BarCodeType Ref="8" type="Stimulsoft.Report.BarCodes.StiCode128bBarCodeType" isKey="true" />
+              <ClientRectangle>0.38,0.96,2.29,0.37</ClientRectangle>
+              <Code>{BarCode.BarCode}</Code>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8,Bold,Pixel</Font>
+              <ForeColor>Black</ForeColor>
+              <Guid>92c33815fe9547488f6464d50a756869</Guid>
+              <Name>BarCode2</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+            </BarCode2>
+            <Text15 Ref="9" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,1.39,2.81,0.25</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Verdana,14</Font>
+              <Guid>24ca7e9de4664bb3911b57e15035baf2</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text15</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>{BarCode.BarCode}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text15>
+            <Text16 Ref="10" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>1.5,0.6,1.31,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Verdana,12</Font>
+              <Guid>dfa0778086664aeb95c6e32df43db801</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text16</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>Color: {BarCode.Color}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text16>
+            <Text1 Ref="11" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0,2.85,0.28</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Calibri,16,Bold</Font>
+              <Guid>dc2972f3f2de454c8d451f1a185162b6</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text1</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>{BarCode.CName}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text1>
+            <Text2 Ref="12" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>1.5,0.32,1.3,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Verdana,12</Font>
+              <Guid>a32d1c0c8d1a40f887e821ae66244b89</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text2</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>PCS: {BarCode.OPStock}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text2>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataRelationName isNull="true" />
+          <DataSourceName>BarCode</DataSourceName>
+          <Filters isList="true" count="0" />
+          <Name>DataBand2</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Sort isList="true" count="0" />
+        </DataBand2>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>969b4889b4e44898ac67ad8e579fca5a</Guid>
+      <Margins>0.078740157480315,0.078740157480315,0.078740157480315,0.078740157480315</Margins>
+      <Name>Page2</Name>
+      <PageHeight>2</PageHeight>
+      <PageWidth>3</PageWidth>
+      <Report isRef="0" />
+      <Watermark Ref="13" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
+        <Font>Arial,100</Font>
+        <TextBrush>[50:0:0:0]</TextBrush>
+      </Watermark>
+    </Page2>
+  </Pages>
+  <PrinterSettings Ref="14" type="Stimulsoft.Report.Print.StiPrinterSettings" isKey="true" />
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Report</ReportAlias>
+  <ReportChanged>4/18/2026 8:47:21 AM</ReportChanged>
+  <ReportCreated>1/26/2025 2:11:32 PM</ReportCreated>
+  <ReportFile>E:\PROJECTS\Software Code\GarmentERP\GarmenERP\Report\Cutting_BarCode.mrt</ReportFile>
+  <ReportGuid>b2d0034a499e4943a90ca891e7803249</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Inches</ReportUnit>
+  <ReportVersion>2012.1.1300</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+        }
+
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>

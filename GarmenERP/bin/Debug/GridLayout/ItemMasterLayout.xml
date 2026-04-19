@@ -1,0 +1,419 @@
+﻿<XtraSerializer version="1.0" application="View">
+  <property name="#LayoutVersion" />
+  <property name="OptionsView" isnull="true" iskey="true">
+    <property name="ColumnAutoWidth">false</property>
+    <property name="ShowAutoFilterRow">true</property>
+    <property name="ShowFooter">true</property>
+    <property name="ShowGroupPanel">false</property>
+  </property>
+  <property name="ActiveFilterEnabled">true</property>
+  <property name="Columns" iskey="true" value="38">
+    <property name="Item1" isnull="true" iskey="true">
+      <property name="Name">colItemId</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">ItemId</property>
+      <property name="ColumnEditName" />
+      <property name="Width">64</property>
+    </property>
+    <property name="Item2" isnull="true" iskey="true">
+      <property name="Name">colCode</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">Code</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">1</property>
+      <property name="Visible">true</property>
+      <property name="Width">52</property>
+    </property>
+    <property name="Item3" isnull="true" iskey="true">
+      <property name="Name">colBarCode</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="OptionsFilter" isnull="true" iskey="true">
+        <property name="AutoFilterCondition">Like</property>
+      </property>
+      <property name="FieldName">BarCode</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">2</property>
+      <property name="Visible">true</property>
+    </property>
+    <property name="Item4" isnull="true" iskey="true">
+      <property name="Name">colItemName</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="OptionsFilter" isnull="true" iskey="true">
+        <property name="AutoFilterCondition">Like</property>
+      </property>
+      <property name="FieldName">ItemName</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">3</property>
+      <property name="Visible">true</property>
+      <property name="Width">229</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">ItemName</property>
+          <property name="SummaryType">Count</property>
+          <property name="DisplayFormat">Total: {0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item5" isnull="true" iskey="true">
+      <property name="Name">colDescription</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">Description</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">4</property>
+      <property name="Visible">true</property>
+      <property name="Width">136</property>
+    </property>
+    <property name="Item6" isnull="true" iskey="true">
+      <property name="Name">colItemType</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">ItemType</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">5</property>
+      <property name="Visible">true</property>
+      <property name="Width">82</property>
+    </property>
+    <property name="Item7" isnull="true" iskey="true">
+      <property name="Name">colCategory</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">Category</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">6</property>
+      <property name="Visible">true</property>
+    </property>
+    <property name="Item8" isnull="true" iskey="true">
+      <property name="Name">colColor</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">Color</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">9</property>
+      <property name="Visible">true</property>
+      <property name="Width">53</property>
+    </property>
+    <property name="Item9" isnull="true" iskey="true">
+      <property name="Name">colUnit</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">Unit</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">10</property>
+      <property name="Visible">true</property>
+      <property name="Width">47</property>
+    </property>
+    <property name="Item10" isnull="true" iskey="true">
+      <property name="Name">colHSNCode</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">HSNCode</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">11</property>
+      <property name="Visible">true</property>
+      <property name="Width">81</property>
+    </property>
+    <property name="Item11" isnull="true" iskey="true">
+      <property name="Name">colOPStock</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">OPStock</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">12</property>
+      <property name="Visible">true</property>
+      <property name="Width">74</property>
+    </property>
+    <property name="Item12" isnull="true" iskey="true">
+      <property name="Name">colPurchasePrice</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">PurchasePrice</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">13</property>
+      <property name="Visible">true</property>
+      <property name="Width">110</property>
+    </property>
+    <property name="Item13" isnull="true" iskey="true">
+      <property name="Name">colMRP</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">MRP</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">14</property>
+      <property name="Visible">true</property>
+    </property>
+    <property name="Item14" isnull="true" iskey="true">
+      <property name="Name">colSalesPrice</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">SalesPrice</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">15</property>
+      <property name="Visible">true</property>
+      <property name="Width">89</property>
+    </property>
+    <property name="Item15" isnull="true" iskey="true">
+      <property name="Name">colSalesPrice1</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">SalesPrice1</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">16</property>
+      <property name="Visible">true</property>
+      <property name="Width">93</property>
+    </property>
+    <property name="Item16" isnull="true" iskey="true">
+      <property name="Name">colMfgBy</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">MfgBy</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">19</property>
+      <property name="Visible">true</property>
+      <property name="Width">63</property>
+    </property>
+    <property name="Item17" isnull="true" iskey="true">
+      <property name="Name">colRemark</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">Remark</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">20</property>
+      <property name="Visible">true</property>
+      <property name="Width">67</property>
+    </property>
+    <property name="Item18" isnull="true" iskey="true">
+      <property name="Name">colIsSale</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">IsSale</property>
+      <property name="ColumnEditName" />
+      <property name="Width">59</property>
+    </property>
+    <property name="Item19" isnull="true" iskey="true">
+      <property name="Name">colIsPurchase</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">IsPurchase</property>
+      <property name="ColumnEditName" />
+      <property name="Width">89</property>
+    </property>
+    <property name="Item20" isnull="true" iskey="true">
+      <property name="Name">colIsActive</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">IsActive</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">21</property>
+      <property name="Visible">true</property>
+      <property name="Width">72</property>
+    </property>
+    <property name="Item21" isnull="true" iskey="true">
+      <property name="Name">colOther1</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">Other1</property>
+      <property name="ColumnEditName" />
+      <property name="Width">63</property>
+    </property>
+    <property name="Item22" isnull="true" iskey="true">
+      <property name="Name">colOther2</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">Other2</property>
+      <property name="ColumnEditName" />
+      <property name="Width">63</property>
+    </property>
+    <property name="Item23" isnull="true" iskey="true">
+      <property name="Name">colFlag</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">Flag</property>
+      <property name="ColumnEditName" />
+      <property name="Width">45</property>
+    </property>
+    <property name="Item24" isnull="true" iskey="true">
+      <property name="Name">colImagePath</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">ImagePath</property>
+      <property name="ColumnEditName" />
+      <property name="Width">89</property>
+    </property>
+    <property name="Item25" isnull="true" iskey="true">
+      <property name="Name">colImage</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">Image</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">22</property>
+      <property name="Visible">true</property>
+      <property name="Width">78</property>
+    </property>
+    <property name="Item26" isnull="true" iskey="true">
+      <property name="Name">colSys_Name</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">Sys_Name</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">23</property>
+      <property name="Visible">true</property>
+      <property name="Width">84</property>
+    </property>
+    <property name="Item27" isnull="true" iskey="true">
+      <property name="Name">colSys_TIme</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">Sys_TIme</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">24</property>
+      <property name="Visible">true</property>
+      <property name="Width">83</property>
+    </property>
+    <property name="Item28" isnull="true" iskey="true">
+      <property name="Name">colS_SessionId</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">S_SessionId</property>
+      <property name="ColumnEditName" />
+      <property name="Width">96</property>
+    </property>
+    <property name="Item29" isnull="true" iskey="true">
+      <property name="Name">colCurUser</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">CurUser</property>
+      <property name="ColumnEditName" />
+      <property name="Width">73</property>
+    </property>
+    <property name="Item30" isnull="true" iskey="true">
+      <property name="Name">colBranchId</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">BranchId</property>
+      <property name="ColumnEditName" />
+      <property name="Width">77</property>
+    </property>
+    <property name="Item31" isnull="true" iskey="true">
+      <property name="Name">colBCode</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">BCode</property>
+      <property name="ColumnEditName" />
+      <property name="Width">60</property>
+    </property>
+    <property name="Item32" isnull="true" iskey="true">
+      <property name="Name">colBranchName</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">BranchName</property>
+      <property name="ColumnEditName" />
+      <property name="Width">178</property>
+    </property>
+    <property name="Item33" isnull="true" iskey="true">
+      <property name="Name">colTaxPer</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">TaxPer</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">17</property>
+      <property name="Visible">true</property>
+      <property name="Width">65</property>
+    </property>
+    <property name="Item34" isnull="true" iskey="true">
+      <property name="Name">colTaxType</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">TaxType</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">18</property>
+      <property name="Visible">true</property>
+      <property name="Width">80</property>
+    </property>
+    <property name="Item35" isnull="true" iskey="true">
+      <property name="Name">colYN</property>
+      <property name="FieldName">YN</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">0</property>
+      <property name="Visible">true</property>
+      <property name="Width">38</property>
+    </property>
+    <property name="Item36" isnull="true" iskey="true">
+      <property name="Name">colItemSize</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">ItemSize</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">25</property>
+      <property name="Visible">true</property>
+      <property name="Width">77</property>
+    </property>
+    <property name="Item37" isnull="true" iskey="true">
+      <property name="Name">colCatelogId</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">CatelogId</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">8</property>
+      <property name="Visible">true</property>
+      <property name="Width">82</property>
+    </property>
+    <property name="Item38" isnull="true" iskey="true">
+      <property name="Name">colSKUId</property>
+      <property name="OptionsColumn" isnull="true" iskey="true">
+        <property name="AllowEdit">false</property>
+      </property>
+      <property name="FieldName">SKUId</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">7</property>
+      <property name="Visible">true</property>
+      <property name="Width">57</property>
+    </property>
+  </property>
+  <property name="ActiveFilterString" />
+  <property name="MRUFilters">~Xtra#Base64AAEAAAD/////AQAAAAAAAAAMAgAAAF1EZXZFeHByZXNzLlh0cmFHcmlkLnYxNy4xLCBWZXJzaW9uPTE3LjEuMy4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI4OGQxNzU0ZDcwMGU0OWEFAQAAADZEZXZFeHByZXNzLlh0cmFHcmlkLlZpZXdzLkJhc2UuTVJVVmlld0ZpbHRlckNvbGxlY3Rpb24BAAAAE0NvbGxlY3Rpb25CYXNlK2xpc3QDHFN5c3RlbS5Db2xsZWN0aW9ucy5BcnJheUxpc3QCAAAACQMAAAAEAwAAABxTeXN0ZW0uQ29sbGVjdGlvbnMuQXJyYXlMaXN0AwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24FAAAICAkEAAAACgAAAAwAAAAQBAAAABAAAAAJBQAAAAkGAAAACQcAAAAJCAAAAAkJAAAACQoAAAAJCwAAAAkMAAAACQ0AAAAJDgAAAA0GDA8AAABZRGV2RXhwcmVzcy5EYXRhLnYxNy4xLCBWZXJzaW9uPTE3LjEuMy4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI4OGQxNzU0ZDcwMGU0OWEFBQAAAClEZXZFeHByZXNzLlh0cmFHcmlkLlZpZXdzLkJhc2UuVmlld0ZpbHRlcgIAAAAYZk5vbkNvbHVtbkZpbHRlckNyaXRlcmlhE0NvbGxlY3Rpb25CYXNlK2xpc3QEAypEZXZFeHByZXNzLkRhdGEuRmlsdGVyaW5nLkNyaXRlcmlhT3BlcmF0b3IPAAAAHFN5c3RlbS5Db2xsZWN0aW9ucy5BcnJheUxpc3QCAAAACgkQAAAAAQYAAAAFAAAACgkRAAAAAQcAAAAFAAAACgkSAAAAAQgAAAAFAAAACgkTAAAAAQkAAAAFAAAACgkUAAAAAQoAAAAFAAAACgkVAAAAAQsAAAAFAAAACgkWAAAAAQwAAAAFAAAACgkXAAAAAQ0AAAAFAAAACgkYAAAAAQ4AAAAFAAAACgkZAAAAARAAAAADAAAACRoAAAACAAAABAAAAAERAAAAAwAAAAkbAAAAAgAAAAQAAAABEgAAAAMAAAAJHAAAAAIAAAAEAAAAARMAAAADAAAACR0AAAACAAAABAAAAAEUAAAAAwAAAAkeAAAAAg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</property>
+  <property name="GroupSummarySortInfoState" />
+  <property name="FindFilterText" />
+  <property name="FindPanelVisible">false</property>
+</XtraSerializer>

@@ -1,0 +1,107 @@
+﻿<XtraSerializer version="1.0" application="View">
+  <property name="#LayoutVersion" />
+  <property name="OptionsView" isnull="true" iskey="true">
+    <property name="ColumnAutoWidth">false</property>
+    <property name="ShowFooter">true</property>
+    <property name="ShowGroupPanel">false</property>
+  </property>
+  <property name="ActiveFilterEnabled">true</property>
+  <property name="Columns" iskey="true" value="10">
+    <property name="Item1" isnull="true" iskey="true">
+      <property name="Name">colUserId</property>
+      <property name="FieldName">UserId</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">0</property>
+      <property name="Visible">true</property>
+      <property name="Width">64</property>
+    </property>
+    <property name="Item2" isnull="true" iskey="true">
+      <property name="Name">colBeginTimeStamp</property>
+      <property name="FieldName">BeginTimeStamp</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">4</property>
+      <property name="Visible">true</property>
+      <property name="Width">170</property>
+      <property name="DisplayFormat" isnull="true" iskey="true">
+        <property name="FormatString">dd/MM/yyyy hh:mm:ss</property>
+        <property name="FormatType">None</property>
+      </property>
+    </property>
+    <property name="Item3" isnull="true" iskey="true">
+      <property name="Name">colEndTimeStamp</property>
+      <property name="FieldName">EndTimeStamp</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">5</property>
+      <property name="Visible">true</property>
+      <property name="Width">211</property>
+      <property name="DisplayFormat" isnull="true" iskey="true">
+        <property name="FormatString">dd/MM/yyyy hh:mm:ss</property>
+        <property name="FormatType">None</property>
+      </property>
+    </property>
+    <property name="Item4" isnull="true" iskey="true">
+      <property name="Name">colPCName</property>
+      <property name="FieldName">PCName</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">2</property>
+      <property name="Visible">true</property>
+      <property name="Width">130</property>
+    </property>
+    <property name="Item5" isnull="true" iskey="true">
+      <property name="Name">colPCIPAddress</property>
+      <property name="FieldName">PCIPAddress</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">3</property>
+      <property name="Visible">true</property>
+      <property name="Width">149</property>
+    </property>
+    <property name="Item6" isnull="true" iskey="true">
+      <property name="Name">colUserName</property>
+      <property name="FieldName">UserName</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">1</property>
+      <property name="Visible">true</property>
+      <property name="Width">89</property>
+    </property>
+    <property name="Item7" isnull="true" iskey="true">
+      <property name="Name">colBranchName</property>
+      <property name="FieldName">BranchName</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">6</property>
+      <property name="Visible">true</property>
+      <property name="Width">118</property>
+    </property>
+    <property name="Item8" isnull="true" iskey="true">
+      <property name="Name">colCId</property>
+      <property name="FieldName">CId</property>
+      <property name="ColumnEditName" />
+      <property name="Width">40</property>
+    </property>
+    <property name="Item9" isnull="true" iskey="true">
+      <property name="Name">colCName</property>
+      <property name="FieldName">CName</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">7</property>
+      <property name="Visible">true</property>
+      <property name="Width">218</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">CName</property>
+          <property name="SummaryType">Count</property>
+          <property name="DisplayFormat">Total: {0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item10" isnull="true" iskey="true">
+      <property name="Name">colSessionId</property>
+      <property name="FieldName">SessionId</property>
+      <property name="ColumnEditName" />
+      <property name="Width">82</property>
+    </property>
+  </property>
+  <property name="ActiveFilterString" />
+  <property name="GroupSummarySortInfoState" />
+  <property name="FindFilterText" />
+  <property name="FindPanelVisible">false</property>
+</XtraSerializer>

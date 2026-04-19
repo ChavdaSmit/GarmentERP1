@@ -1,0 +1,9 @@
+Delete From  Tbl_LedgerMaster where PromoSMS <> 'ORINGNAL'
+truncate table Tbl_ItemMaster
+truncate table Tbl_PurchaseMaster
+truncate table Tbl_PurchaseDetail
+truncate table Tbl_SaleMaster
+truncate table Tbl_SaleDetail
+truncate table Tbl_StockAdjust
+truncate table Tbl_PaymentMaster
+Truncate Table Tbl_OPBalance

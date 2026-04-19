@@ -1,0 +1,31 @@
+============== Insert Setting=========================
+Go
+Insert Into Tbl_Settings 
+(SettingName, SettingValue, IsActive, BranchId, CId)
+Select 'Fetch GSTDetail Version(1/2/3)','2', 'True', BranchId, CId From Tbl_BranchMaster
+
+============== Add GroupMaster =========================
+
+Go
+Insert Into Tbl_GroupMaster 
+( GroupType, GroupName, Remark1, Remark2, DispSrNo, CId, IsActive, URights)
+Select 'Group Master','Item Type','','', 0 , CId , 1, 1 From Tbl_CompanyMaster
+
+============== Add Report =========================
+Go
+Insert Into Tbl_Reports
+(ReportName, Views_query, Remark, Report_Type, DispNo)
+Values('Delete Purchase Detail', 'Select * From View_PurchaseDetail', '', 'Purchase Report', 5)
+
+============== Add Page=========================
+Go
+Insert Into tbl_PageViewMaster(PageViewName, MenuName, PageText,IsActive, MenuSrNo, Other2)
+Values ('Customer Recipt','Trans','Customer Recipt', 1,1,'')
+
+GO
+INSERT INTO tbl_UserRightsMaster ([UserId], [PageViewId], [AllowAccess], [NewRecord], [ModifyRecord], [DeleteRecord], [BranchId])
+SELECT UserId, (select PageViewId from tbl_PageViewMaster where PageViewName = 'Customer Recipt') AS PageViewId, 0,0,0,0, BranchId
+FROM tbl_UserMaster
+
+============== Change Sql Pwd=========================
+ALTER LOGIN [sa] WITH PASSWORD = 'Land@.786' OLD_PASSWORD = 'Zibra@.786' ;

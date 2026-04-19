@@ -1,0 +1,117 @@
+﻿<XtraSerializer version="1.0" application="View">
+  <property name="#LayoutVersion" />
+  <property name="OptionsView" isnull="true" iskey="true">
+    <property name="ColumnAutoWidth">false</property>
+    <property name="ShowAutoFilterRow">true</property>
+    <property name="ShowFooter">true</property>
+    <property name="ShowGroupPanel">false</property>
+  </property>
+  <property name="ActiveFilterEnabled">true</property>
+  <property name="Columns" iskey="true" value="11">
+    <property name="Item1" isnull="true" iskey="true">
+      <property name="Name">colVId</property>
+      <property name="FieldName">VId</property>
+      <property name="ColumnEditName" />
+      <property name="Width">41</property>
+    </property>
+    <property name="Item2" isnull="true" iskey="true">
+      <property name="Name">colSrNo</property>
+      <property name="Caption">Trans No</property>
+      <property name="FieldName">SrNo</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">0</property>
+      <property name="Visible">true</property>
+      <property name="Width">87</property>
+    </property>
+    <property name="Item3" isnull="true" iskey="true">
+      <property name="Name">colVNo</property>
+      <property name="FieldName">VNo</property>
+      <property name="ColumnEditName" />
+      <property name="Width">47</property>
+    </property>
+    <property name="Item4" isnull="true" iskey="true">
+      <property name="Name">colEntryDate</property>
+      <property name="FieldName">EntryDate</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">1</property>
+      <property name="Visible">true</property>
+      <property name="Width">84</property>
+    </property>
+    <property name="Item5" isnull="true" iskey="true">
+      <property name="Name">colTransType</property>
+      <property name="Caption">Transaction Type</property>
+      <property name="FieldName">TransType</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">2</property>
+      <property name="Visible">true</property>
+      <property name="Width">194</property>
+    </property>
+    <property name="Item6" isnull="true" iskey="true">
+      <property name="Name">colTransMode</property>
+      <property name="FieldName">TransMode</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">3</property>
+      <property name="Visible">true</property>
+      <property name="Width">139</property>
+    </property>
+    <property name="Item7" isnull="true" iskey="true">
+      <property name="Name">colDrLedgerId</property>
+      <property name="FieldName">DrLedgerId</property>
+      <property name="ColumnEditName" />
+      <property name="Width">94</property>
+    </property>
+    <property name="Item8" isnull="true" iskey="true">
+      <property name="Name">colDrAmt</property>
+      <property name="Caption">Debit Amt</property>
+      <property name="FieldName">DrAmt</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">4</property>
+      <property name="Visible">true</property>
+      <property name="Width">96</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">DrAmt</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item9" isnull="true" iskey="true">
+      <property name="Name">colCrLedgerId</property>
+      <property name="FieldName">CrLedgerId</property>
+      <property name="ColumnEditName" />
+      <property name="Width">93</property>
+    </property>
+    <property name="Item10" isnull="true" iskey="true">
+      <property name="Name">colCrAmt</property>
+      <property name="Caption">Credit Amt</property>
+      <property name="FieldName">CrAmt</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">5</property>
+      <property name="Visible">true</property>
+      <property name="Width">108</property>
+      <property name="Summary" iskey="true" value="1">
+        <property name="Item1" isnull="true" iskey="true">
+          <property name="Tag" isnull="true" />
+          <property name="FieldName">CrAmt</property>
+          <property name="SummaryType">Sum</property>
+          <property name="DisplayFormat">{0}</property>
+        </property>
+      </property>
+    </property>
+    <property name="Item11" isnull="true" iskey="true">
+      <property name="Name">colRemark1</property>
+      <property name="Caption">Payment Detail</property>
+      <property name="FieldName">Remark1</property>
+      <property name="ColumnEditName" />
+      <property name="VisibleIndex">6</property>
+      <property name="Visible">true</property>
+      <property name="Width">415</property>
+    </property>
+  </property>
+  <property name="ActiveFilterString" />
+  <property name="GroupSummarySortInfoState" />
+  <property name="FindFilterText" />
+  <property name="FindPanelVisible">false</property>
+</XtraSerializer>
